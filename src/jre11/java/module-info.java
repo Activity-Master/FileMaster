@@ -1,3 +1,1 @@
-module com.guicedee.activitymaster.files {
-
-}
+module com.guicedee.activitymaster.files {}
